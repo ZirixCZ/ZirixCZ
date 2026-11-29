@@ -5,8 +5,6 @@ PS: Thanks!
 
 # Hello, how are you today :wave:
 
-<a href="https://github.com/ZirixCZ"><img align="right" width="50%" src="https://github-readme-stats.vercel.app/api?username=ZirixCZ&show_icons=true&theme=dark&locale=en" alt="ZirixCZ" /></a>
-
 ## 🙋 Brief introduction
   - I am a computer science student
   - Front-end enthusiast
