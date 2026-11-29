@@ -16,9 +16,6 @@ PS: Thanks!
   <a href="mailto:zirixcz@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/michal-vani%C5%A1-5290a6219/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
   
 ## 💡 Projects that are being worked on 
 - **[cmus-rpc-c](https://github.com/ZirixCZ/cmus-rpc-c)** - discord Rich Presence for cmus player written in C
